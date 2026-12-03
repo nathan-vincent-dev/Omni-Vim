@@ -10,12 +10,12 @@
     }
   },
   "background": {
-    "scripts": ["background.js"]
+    "scripts": ["background.ts"]
   },
   "content_scripts": [
     {
       "matches": ["<all_urls>"],
-      "js": ["main.js"]
+      "js": ["main.ts"]
     }
   ]
 }
