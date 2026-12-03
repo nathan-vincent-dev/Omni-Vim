@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "OmniVim",
+  "version": "0.1.0",
+  "description": "Vim for coding, docs, and navigation. The perfect all in one extension!",
+  "permissions": ["tabs"],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "omnivim@foo.com"
+    }
+  },
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["main.js"]
+    }
+  ]
+}
