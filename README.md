@@ -1,5 +1,5 @@
 # OmniVim
-Firefox extension aiming to have browser-wide Vim motions. Name is subject to change.
+Vim motions for text and browser navigation.
 
 ## Why am I working on this
 I've found many Vim extensions to be close to what I want but not quite perfect. Many of them have motions for moving around tabs or motions for text boxes, but not both. 
