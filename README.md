@@ -1,4 +1,4 @@
-# Omni Vim
+# OmniVim
 Vim motions for text and browser navigation.
 
 ## Why am I working on this
